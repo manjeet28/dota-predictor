@@ -1,0 +1,6 @@
+lightgbm==4.7.0
+numpy==2.4.6
+openskill==6.2.0
+pandas==3.1.1
+pyarrow==26.0.1
+scikit-learn==1.9.1
